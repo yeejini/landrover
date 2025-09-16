@@ -1,0 +1,105 @@
+/* 헤더의 CSS */
+        header {
+            width: 1100px;
+            height: 100px;
+        }
+        #logo {
+            float:left;
+            width: 130px;
+            height: 70px;
+            margin:10px 30px ;
+        }
+        nav {
+            
+            float : right;
+            width: 740px;
+            height: 30px;
+            margin:30px 30px ;
+        }
+        nav ul {
+            
+            list-style-type: none;
+            margin : 0;
+            padding:0;
+        }
+        nav li {
+            
+            display:inline-block;
+            list-style-type: none;
+            margin:30px;
+            margin : 0 30px;
+            padding:0 5px;
+        }
+        nav a {
+            text-decoration: none;
+        }
+        /* 슬라이더의 CSS */
+        #slider {
+            
+            width: 1100px;
+            height: 450px;  
+        }
+        /* 섹션의 CSS */
+        section {
+            
+            width: 1100px;
+            height: 280px;  
+        }  
+        article {
+            
+            /* display : inline-block; */
+            float:left; 
+            width: 340px;
+            height: 145px;  
+            margin : 30px 10px;
+        }
+        article h3 {
+            margin:0;
+            font-size:16px;
+        }
+        article img {
+            
+            margin:0 10px 0 0;
+            float:left;
+        }
+        article p {
+            font-size:12px;
+        }
+        article h4 {
+            font-size:14px;
+        }
+        article .icon {
+            float:left;
+            width: 100px;
+            height: 75px;
+            margin: 10px 5px;
+        }
+        article .icon img{
+            float:left;
+            margin: 0 0 0 20px;
+        }   
+        article .icon span {
+            width:100%;
+            display:block;
+            float:left;
+            margin:10px 0 0;
+            font-size:12px;
+            text-align:center;
+        }     
+        
+        /* 푸터의 CSS */
+        footer {
+            
+            width: 1100px;
+            height: 100px;
+            background-color: #eee;
+        }   
+        footer img {
+            float:left;
+            margin:20px;
+        }   
+        footer p {
+            float:right;
+            margin:40px 100px;
+            font-size:12px;
+        }        
